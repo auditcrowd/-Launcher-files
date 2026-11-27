@@ -1,0 +1,3 @@
+12eec1a0b0d4ee93407a826e616258804aa888d49fa2b7d3c0cf014cbd7beb81  AuditCrowd-Launcher-Setup-0.1.0.exe
+59cccbf1c51d9663b63c39e957f699622dc3b231d29419ab136f49d7268e2e8f  AuditCrowd-Launcher-Setup-0.1.0.exe.blockmap
+3f59c1ec3f1d27241b5b28b3695fefe0481552b253f1cf238b31173f162fb684  latest.yml
