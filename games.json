@@ -4,32 +4,32 @@
     {
       "id": "crossroads",
       "title": "Crossroads Rally",
-      "version": "1.0.0",
-      "url": "https://github.com/auditcrowd/-Launcher-files/releases/download/crossroads-v1.0.0/crossroads-1.0.0.tar.gz",
-      "size": 419673,
-      "sha256": "e7192862958e165eb35e33537f52b468f57eb308d3cc35c42148845ab41a3893",
+      "version": "1.0.1",
+      "url": "https://github.com/auditcrowd/-Launcher-files/releases/download/crossroads-v1.0.1/crossroads-1.0.1.tar.gz",
+      "size": 422720,
+      "sha256": "25e8884e30bf0da8bcbdcdbe0fd65bd1f4947e1dfdca95a29749adde2edd9dd7",
       "entry": "index.html",
-      "built": "2026-11-27T22:01:08.136Z"
+      "built": "2026-11-27T22:19:02.928Z"
     },
     {
       "id": "deception",
       "title": "Deception",
-      "version": "1.0.0",
-      "url": "https://github.com/auditcrowd/-Launcher-files/releases/download/deception-v1.0.0/deception-1.0.0.tar.gz",
-      "size": 4915072,
-      "sha256": "db32ec40f335eaa407e785f42604297e3fa82d40b5e12a5dc3d639acf21f78c8",
+      "version": "1.0.1",
+      "url": "https://github.com/auditcrowd/-Launcher-files/releases/download/deception-v1.0.1/deception-1.0.1.tar.gz",
+      "size": 4917706,
+      "sha256": "9ba2e91f9e312b4ad095ef11156271ee1937badbf6efb50b9fbf1d5cc058276c",
       "entry": "index.html",
-      "built": "2026-11-27T22:01:08.851Z"
+      "built": "2026-11-27T22:19:03.622Z"
     },
     {
       "id": "torque",
       "title": "Torque",
-      "version": "1.0.0",
-      "url": "https://github.com/auditcrowd/-Launcher-files/releases/download/torque-v1.0.0/torque-1.0.0.tar.gz",
-      "size": 1305280,
-      "sha256": "b63ed4aadde53e3d3d781b7f074e121e1be47616bd29edbd2f2947f88244037c",
+      "version": "1.0.1",
+      "url": "https://github.com/auditcrowd/-Launcher-files/releases/download/torque-v1.0.1/torque-1.0.1.tar.gz",
+      "size": 1307847,
+      "sha256": "d0629cb71bd512515183133b30f4860396af80fd5b8f6937929c81189f994cc3",
       "entry": "index.html",
-      "built": "2026-11-27T22:01:09.307Z"
+      "built": "2026-11-27T22:19:04.069Z"
     }
   ]
 }
