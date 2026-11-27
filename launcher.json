@@ -1,17 +1,17 @@
 {
   "product": "AuditCrowd Launcher",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "platform": "windows-x64",
-  "file": "AuditCrowd-Launcher-Setup-0.1.0.exe",
-  "url": "https://github.com/auditcrowd/-Launcher-files/releases/download/v0.1.0/AuditCrowd-Launcher-Setup-0.1.0.exe",
-  "size": 113214680,
-  "sha512": "RB8TZZQYNolnsABxqY6PL4dmPwAh6D82V5i5B2GqAlfsr0htXTrQq3rU6dynD5/WtcchbxloVSDc67tsKo8qeg==",
-  "sha256": "12eec1a0b0d4ee93407a826e616258804aa888d49fa2b7d3c0cf014cbd7beb81",
+  "file": "AuditCrowd-Launcher-Setup-0.2.0.exe",
+  "url": "https://github.com/auditcrowd/-Launcher-files/releases/download/v0.2.0/AuditCrowd-Launcher-Setup-0.2.0.exe",
+  "size": 113219928,
+  "sha512": "blPhxJ2UjBJG2AxFocjQm5Tb6s27eTlohFkrXkyc1f4VFhjb6vym8UngLQWOVeeFxkALMNopeKtCDpY0xIOa1w==",
+  "sha256": "be10654479e1071b73444240697e72f9a3b1083153d18c2ab370aba99de3c0ca",
   "signed": "self-signed",
   "signer": "Gabriel Osinaga",
   "thumbprint": "962C5F94874DED1067D5B8218DEF97FA89BFD618",
   "certificateUrl": "https://github.com/auditcrowd/-Launcher-files/blob/main/certs/gabriel-osinaga-code-signing.cer",
   "certificateExpires": "2027-11-27",
-  "release": "https://github.com/auditcrowd/-Launcher-files/releases/tag/v0.1.0",
-  "published": "2026-11-27T21:36:06.107Z"
+  "release": "https://github.com/auditcrowd/-Launcher-files/releases/tag/v0.2.0",
+  "published": "2026-11-27T22:02:08.742Z"
 }

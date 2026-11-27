@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "games": [
+    {
+      "id": "crossroads",
+      "title": "Crossroads Rally",
+      "version": "1.0.0",
+      "url": "https://github.com/auditcrowd/-Launcher-files/releases/download/crossroads-v1.0.0/crossroads-1.0.0.tar.gz",
+      "size": 419673,
+      "sha256": "e7192862958e165eb35e33537f52b468f57eb308d3cc35c42148845ab41a3893",
+      "entry": "index.html",
+      "built": "2026-11-27T22:01:08.136Z"
+    },
+    {
+      "id": "deception",
+      "title": "Deception",
+      "version": "1.0.0",
+      "url": "https://github.com/auditcrowd/-Launcher-files/releases/download/deception-v1.0.0/deception-1.0.0.tar.gz",
+      "size": 4915072,
+      "sha256": "db32ec40f335eaa407e785f42604297e3fa82d40b5e12a5dc3d639acf21f78c8",
+      "entry": "index.html",
+      "built": "2026-11-27T22:01:08.851Z"
+    },
+    {
+      "id": "torque",
+      "title": "Torque",
+      "version": "1.0.0",
+      "url": "https://github.com/auditcrowd/-Launcher-files/releases/download/torque-v1.0.0/torque-1.0.0.tar.gz",
+      "size": 1305280,
+      "sha256": "b63ed4aadde53e3d3d781b7f074e121e1be47616bd29edbd2f2947f88244037c",
+      "entry": "index.html",
+      "built": "2026-11-27T22:01:09.307Z"
+    }
+  ]
+}
