@@ -4,32 +4,52 @@
     {
       "id": "crossroads",
       "title": "Crossroads Rally",
-      "version": "1.0.1",
-      "url": "https://github.com/auditcrowd/-Launcher-files/releases/download/crossroads-v1.0.1/crossroads-1.0.1.tar.gz",
-      "size": 422720,
-      "sha256": "25e8884e30bf0da8bcbdcdbe0fd65bd1f4947e1dfdca95a29749adde2edd9dd7",
+      "version": "1.0.2",
+      "url": "https://github.com/auditcrowd/-Launcher-files/releases/download/crossroads-v1.0.2/crossroads-1.0.2.tar.gz",
+      "size": 421563,
+      "sha256": "cba0ee9ba895eb40a6a9edf8846b8e07d2caedbe75b5f53b838dc475e1d9b04c",
       "entry": "index.html",
-      "built": "2026-11-27T22:19:02.928Z"
+      "built": "2026-12-11T20:05:07.785Z"
     },
     {
       "id": "deception",
       "title": "Deception",
-      "version": "1.0.1",
-      "url": "https://github.com/auditcrowd/-Launcher-files/releases/download/deception-v1.0.1/deception-1.0.1.tar.gz",
-      "size": 4917706,
-      "sha256": "9ba2e91f9e312b4ad095ef11156271ee1937badbf6efb50b9fbf1d5cc058276c",
+      "version": "1.1.0",
+      "url": "https://github.com/auditcrowd/-Launcher-files/releases/download/deception-v1.1.0/deception-1.1.0.tar.gz",
+      "size": 4919900,
+      "sha256": "98c4cdc2fae432e3aa38b42211046c06984574e8c74465bbb50645dc282b2560",
       "entry": "index.html",
-      "built": "2026-11-27T22:19:03.622Z"
+      "built": "2026-12-11T20:05:08.947Z"
     },
     {
       "id": "torque",
       "title": "Torque",
-      "version": "1.0.1",
-      "url": "https://github.com/auditcrowd/-Launcher-files/releases/download/torque-v1.0.1/torque-1.0.1.tar.gz",
-      "size": 1307847,
-      "sha256": "d0629cb71bd512515183133b30f4860396af80fd5b8f6937929c81189f994cc3",
+      "version": "1.1.0",
+      "url": "https://github.com/auditcrowd/-Launcher-files/releases/download/torque-v1.1.0/torque-1.1.0.tar.gz",
+      "size": 1309570,
+      "sha256": "3c5b369568c1a448484a2118ebc5471e0cf2d3b3650e6ef54a736436f016c1f3",
       "entry": "index.html",
-      "built": "2026-11-27T22:19:04.069Z"
+      "built": "2026-12-11T20:05:09.697Z"
+    },
+    {
+      "id": "factory",
+      "title": "Factory Trainer",
+      "version": "0.1.0",
+      "url": "https://github.com/auditcrowd/-Launcher-files/releases/download/factory-v0.1.0/factory-0.1.0.tar.gz",
+      "size": 20676611,
+      "sha256": "bbc47d78bcebbf4f4643a07d35d885db7a6f178a8259af97a49eb25071d6a2c4",
+      "entry": "index.html",
+      "built": "2026-12-11T20:05:14.629Z"
+    },
+    {
+      "id": "cybercommand",
+      "title": "Cyber Command",
+      "version": "0.2.1",
+      "url": "https://github.com/auditcrowd/-Launcher-files/releases/download/cybercommand-v0.2.1/cybercommand-0.2.1.tar.gz",
+      "size": 5314920,
+      "sha256": "4f46d79d252b6e683126a12474ff6c19f8e7d26f40f0c68471f0d315a3da7ba5",
+      "entry": "index.html",
+      "built": "2026-12-11T20:05:15.578Z"
     }
   ]
 }
