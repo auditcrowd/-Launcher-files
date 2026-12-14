@@ -50,6 +50,16 @@
       "sha256": "84d1c1a5e03b4338c87bf34d485af50f75003b6342653774612ada58c828b58c",
       "entry": "index.html",
       "built": "2026-12-11T20:56:03.018Z"
+    },
+    {
+      "id": "showcase",
+      "title": "Showcase",
+      "version": "0.1.0",
+      "url": "https://github.com/auditcrowd/-Launcher-files/releases/download/showcase-v0.1.0/showcase-0.1.0.tar.gz",
+      "size": 37678237,
+      "sha256": "22aa85a49aa7cd883b342fe1f9e75636a50a0c6190a11aead4dc449d50ec0036",
+      "entry": "index.html",
+      "built": "2026-12-14T20:44:48.000Z"
     }
   ]
 }
