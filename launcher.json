@@ -1,18 +1,24 @@
 {
   "product": "AuditCrowd Launcher",
   "slogan": "Learn to Earn",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "platform": "windows-x64",
-  "file": "AuditCrowd-Launcher-Setup-0.4.0.exe",
-  "url": "https://github.com/auditcrowd/-Launcher-files/releases/download/v0.4.0/AuditCrowd-Launcher-Setup-0.4.0.exe",
-  "size": 113242568,
-  "sha512": "Jl8MwXCv9ZrAcdpR2nERYqEuOi/FGPiq996Sfjem7KhfKZiLDrZCHPOAvLkdewWyacHYoVmRquX4dFJ0iX5h4A==",
-  "sha256": "a5939a919ea31144fe6a8aa69032eb3c81e385c61807c5dbb5015ebc3d0b5e23",
-  "signed": "self-signed",
-  "signer": "Gabriel Osinaga",
-  "thumbprint": "962C5F94874DED1067D5B8218DEF97FA89BFD618",
-  "certificateUrl": "https://github.com/auditcrowd/-Launcher-files/blob/main/certs/gabriel-osinaga-code-signing.cer",
-  "certificateExpires": "2027-11-27",
-  "release": "https://github.com/auditcrowd/-Launcher-files/releases/tag/v0.4.0",
-  "published": "2026-11-27T23:05:21.474Z"
+  "file": "AuditCrowd-Launcher-Setup-0.5.0.exe",
+  "url": "https://github.com/auditcrowd/-Launcher-files/releases/download/v0.5.0/AuditCrowd-Launcher-Setup-0.5.0.exe",
+  "size": 113308906,
+  "sha512": "bN/IzH/q4fw4TkXCOskhj+cEtiW68FAzbGxc4mumQpbTTx41eUBXQEAzZCabgoLTURP3/65n2aLb/KY4JUoNaQ==",
+  "sha256": "e213e2d133852c95bafb871cc979c7f64b3c7aca7d40df1619147be19449b4af",
+  "signed": false,
+  "signer": null,
+  "thumbprint": null,
+  "certificateUrl": null,
+  "certificateExpires": null,
+  "release": "https://github.com/auditcrowd/-Launcher-files/releases/tag/v0.5.0",
+  "published": "2026-12-16T13:17:10.570Z",
+  "setup": {
+    "file": "AuditCrowd-Setup-0.5.0.exe",
+    "url": "https://github.com/auditcrowd/-Launcher-files/releases/download/v0.5.0/AuditCrowd-Setup-0.5.0.exe",
+    "size": 128512,
+    "sha256": "cc3f272a10962a183b4db9f7348e8153051816aeff12fb7078c934f963958ecd"
+  }
 }
