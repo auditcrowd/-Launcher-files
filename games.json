@@ -4,12 +4,12 @@
     {
       "id": "crossroads",
       "title": "Crossroads Rally",
-      "version": "1.0.3",
-      "url": "https://github.com/auditcrowd/-Launcher-files/releases/download/crossroads-v1.0.3/crossroads-1.0.3.tar.gz",
-      "size": 421844,
-      "sha256": "cfa0f3592a86956b2e481931f321d629777ea9e9fc4dbf096a5207a0692ebf72",
+      "version": "1.1.0",
+      "url": "https://github.com/auditcrowd/-Launcher-files/releases/download/crossroads-v1.1.0/crossroads-1.1.0.tar.gz",
+      "size": 635053,
+      "sha256": "411e3db222cd37b4a98ebde03b8018c5a1756c2fd3c99b298c0bf5f0ec182d17",
       "entry": "index.html",
-      "built": "2026-12-11T20:55:56.922Z"
+      "built": "2026-12-28T14:25:11.000Z"
     },
     {
       "id": "deception",
