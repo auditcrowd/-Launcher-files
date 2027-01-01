@@ -44,12 +44,12 @@
     {
       "id": "cybercommand",
       "title": "Cyber Command",
-      "version": "0.2.2",
-      "url": "https://github.com/auditcrowd/-Launcher-files/releases/download/cybercommand-v0.2.2/cybercommand-0.2.2.tar.gz",
-      "size": 5315307,
-      "sha256": "84d1c1a5e03b4338c87bf34d485af50f75003b6342653774612ada58c828b58c",
+      "version": "0.2.3",
+      "url": "https://github.com/auditcrowd/-Launcher-files/releases/download/cybercommand-v0.2.3/cybercommand-0.2.3.tar.gz",
+      "size": 5315572,
+      "sha256": "5868e06a447ab387bb9691ab4a6cb031c7e2f821430225c5dd116d3efa7bf84a",
       "entry": "index.html",
-      "built": "2026-12-11T20:56:03.018Z"
+      "built": "2027-01-01T02:06:39.000Z"
     },
     {
       "id": "showcase",

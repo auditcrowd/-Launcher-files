@@ -1,4 +1,4 @@
-68bbdbb1abdfaa58da2e2edffe6f80660befa7fcf83e0739859e2d6ad132cc24  AuditCrowd-Launcher-Setup-0.5.3.exe
-44385b48900ba8c98a43f2e75aa4d65170a9d3be28f27824c645db1a8c41125c  AuditCrowd-Launcher-Setup-0.5.3.exe.blockmap
-5fd8287cd1d7487a2a3a7e88e79abb2fcaf9f719155d0427652ae75dd9cd1d57  latest.yml
-cffdb7ba28340ea50658ac1782685bb9a9f291f72cf2268b77b0d06f0d67ecc4  AuditCrowd-Setup-0.5.3.exe
+58a333a21e72baa6404089193d3d03bc6b7fe5b116aa77a1b8e050afd5990863  AuditCrowd-Launcher-Setup-0.6.0.exe
+81a38e1e354c65e67cf44b5b892309d5b51314b87f7a5e5372210c3dec09be6c  AuditCrowd-Launcher-Setup-0.6.0.exe.blockmap
+f025fbef553c96be67eecb6ec309501639288a0294013d905d1d8c532af2391d  latest.yml
+8d2d29cad3c1ccae026afb0d425a407c78ba48dde59e484a79680174c2380878  AuditCrowd-Setup-0.6.0.exe
