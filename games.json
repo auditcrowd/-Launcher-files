@@ -14,12 +14,12 @@
     {
       "id": "deception",
       "title": "Deception",
-      "version": "1.2.0",
-      "url": "https://github.com/auditcrowd/-Launcher-files/releases/download/deception-v1.2.0/deception-1.2.0.tar.gz",
-      "size": 5459252,
-      "sha256": "a8502d12b69e907b5b45886ed2388dfc6b46133419d6a0ca6b6ea5b9c03c061c",
+      "version": "1.2.1",
+      "url": "https://github.com/auditcrowd/-Launcher-files/releases/download/deception-v1.2.1/deception-1.2.1.tar.gz",
+      "size": 5460245,
+      "sha256": "2a21ac370b9a28c1bafe0109217150a96ce128d0c799c381b838a41f74119769",
       "entry": "index.html",
-      "built": "2026-12-31T20:53:18.058Z"
+      "built": "2027-01-01T02:52:24.442Z"
     },
     {
       "id": "torque",
